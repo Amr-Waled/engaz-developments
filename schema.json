@@ -49,6 +49,17 @@
       "inLanguage": "ar-EG",
       "publisher": {
         "@id": "https://engazdevelopments.com/#organization"
+      },
+      "creator": {
+        "@type": "Person",
+        "@id": "https://amrwaled.vercel.app/#person",
+        "name": "Amr Waled",
+        "alternateName": "عمرو وليد",
+        "url": "https://amrwaled.vercel.app/",
+        "sameAs": [
+          "https://www.linkedin.com/in/amrwaledd/",
+          "https://github.com/Amr-Waled"
+        ]
       }
     }
   ]

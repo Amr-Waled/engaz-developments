@@ -73,7 +73,10 @@
           </div>
         </div>
         <div class="flex flex-col gap-3 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
-          <p>\xA9 2026 \u0625\u0646\u062C\u0627\u0632 \u0644\u0644\u062A\u0637\u0648\u064A\u0631 \u0627\u0644\u0639\u0642\u0627\u0631\u064A. \u062C\u0645\u064A\u0639 \u0627\u0644\u062D\u0642\u0648\u0642 \u0645\u062D\u0641\u0648\u0638\u0629.</p>
+          <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <p>\xA9 2026 \u0625\u0646\u062C\u0627\u0632 \u0644\u0644\u062A\u0637\u0648\u064A\u0631 \u0627\u0644\u0639\u0642\u0627\u0631\u064A. \u062C\u0645\u064A\u0639 \u0627\u0644\u062D\u0642\u0648\u0642 \u0645\u062D\u0641\u0648\u0638\u0629.</p>
+            <span class="text-slate-400" dir="ltr">\xB7 Web &amp; System Architecture: <a href="https://amrwaled.vercel.app/" target="_blank" rel="noopener" class="inline-flex min-h-11 items-center hover:text-white">Amr Waled</a></span>
+          </div>
           <div class="flex gap-4"><a href="privacy.html" class="flex min-h-11 items-center hover:text-white">\u0633\u064A\u0627\u0633\u0629 \u0627\u0644\u062E\u0635\u0648\u0635\u064A\u0629</a><a href="contact.html" class="flex min-h-11 items-center hover:text-white">\u0627\u0644\u062F\u0639\u0645 \u0648\u0627\u0644\u062A\u0648\u0627\u0635\u0644</a></div>
         </div>
       </div>

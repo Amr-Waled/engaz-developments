@@ -115,7 +115,10 @@ export function footerTemplate(name = '', projects = []) {
           </div>
         </div>
         <div class="flex flex-col gap-3 pt-6 text-xs text-slate-400 sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2026 إنجاز للتطوير العقاري. جميع الحقوق محفوظة.</p>
+          <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <p>© 2026 إنجاز للتطوير العقاري. جميع الحقوق محفوظة.</p>
+            <span class="text-slate-400" dir="ltr">· Web &amp; System Architecture: <a href="https://amrwaled.vercel.app/" target="_blank" rel="noopener" class="inline-flex min-h-11 items-center hover:text-white">Amr Waled</a></span>
+          </div>
           <div class="flex gap-4"><a href="privacy.html" class="flex min-h-11 items-center hover:text-white">سياسة الخصوصية</a><a href="contact.html" class="flex min-h-11 items-center hover:text-white">الدعم والتواصل</a></div>
         </div>
       </div>

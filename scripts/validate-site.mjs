@@ -15,7 +15,7 @@ const titles = new Set();
 const descriptions = new Set();
 const indexablePages = [];
 const localLinks = new Map();
-const allowedSchemaTypes = new Set(['Organization', 'WebSite', 'WebPage', 'AboutPage', 'ContactPage', 'CollectionPage', 'ImageObject', 'BreadcrumbList', 'ListItem', 'ItemList', 'Place', 'ContactPoint']);
+const allowedSchemaTypes = new Set(['Organization', 'WebSite', 'WebPage', 'AboutPage', 'ContactPage', 'CollectionPage', 'ImageObject', 'BreadcrumbList', 'ListItem', 'ItemList', 'Place', 'ContactPoint', 'Person']);
 
 for (const page of pages) {
   assert(existsSync(page), page + ': missing');

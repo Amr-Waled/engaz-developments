@@ -48,7 +48,15 @@ const indexed = [];
 const revisionPath = 'src/data/page-revisions.json';
 const revisions = existsSync(revisionPath) ? JSON.parse(readFileSync(revisionPath, 'utf8')) : {};
 const today = new Date().toISOString().slice(0, 10);
-const website = { '@type': 'WebSite', '@id': websiteId, url: `${origin}/`, name: 'إنجاز للتطوير العقاري', alternateName: 'Engaz Developments', inLanguage: 'ar-EG', publisher: { '@id': organizationId } };
+const websiteCreator = {
+  '@type': 'Person',
+  '@id': 'https://amrwaled.vercel.app/#person',
+  name: 'Amr Waled',
+  alternateName: 'عمرو وليد',
+  url: 'https://amrwaled.vercel.app/',
+  sameAs: ['https://www.linkedin.com/in/amrwaledd/', 'https://github.com/Amr-Waled'],
+};
+const website = { '@type': 'WebSite', '@id': websiteId, url: `${origin}/`, name: 'إنجاز للتطوير العقاري', alternateName: 'Engaz Developments', inLanguage: 'ar-EG', publisher: { '@id': organizationId }, creator: websiteCreator };
 
 for (const page of pages) {
   let html = readFileSync(page, 'utf8');
